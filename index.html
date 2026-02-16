@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Sayang 🤍</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #ffd6e0, #ffe9f3);
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+            max-width: 420px;
+        }
+
+        h1 {
+            color: #ff6f91;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        button {
+            background: #ff8fab;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff4d6d;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .heart {
+            font-size: 28px;
+            margin-top: 20px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Background Music -->
+<iframe width="0" height="0" 
+src="https://www.youtube.com/embed/WqfNeJWviPw?autoplay=1&loop=1&playlist=WqfNeJWviPw" 
+frameborder="0" allow="autoplay"></iframe>
+
+<div class="card">
+
+    <h1>Happy Birthday Sayang 🤍</h1>
+
+    <button onclick="showName()">Geowell New Certified Engineers</button>
+
+    <div id="nameSection" class="hidden">
+        <h3>Ameir Syahmie Bin Eirwan</h3>
+        <button onclick="showMessage()">Click here to continue session</button>
+    </div>
+
+    <div id="messageSection" class="hidden">
+        <p>
+        Kalau Puteri Gunung Ledang minta tujuh dulang emas,<br>
+        bby tak mampu nak bagi semua tu.<br><br>
+
+        Tapi kalau sayang minta hati bby,<br>
+        dari dulu lagi memang sudah jadi milik sayang HEHEHEH.<br><br>
+
+        Pergi berburu ke Gunung Ledang,<br>
+        Singgah berteduh di tepi perigi,<br>
+        Kalau sayang puteri kayangan,<br>
+        Izinkan bby jadi hulubalang di sisi CEHHHHH 😝<br><br>
+
+        Semoga umur sayang bertambah dengan bahagia,<br>
+        dipermudahkan semua urusan,<br>
+        dan kekal jadi perempuan paling manja dalam hidup bby.<br><br>
+
+        Hari ini dunia sambut hari lahir seorang puteri…<br>
+        tapi bby sambut hari jadi calon permaisuri hati bby EHEEE 😝
+        </p>
+        <div class="heart">🤍</div>
+    </div>
+
+</div>
+
+<script>
+function showName() {
+    document.getElementById("nameSection").classList.remove("hidden");
+}
+
+function showMessage() {
+    document.getElementById("messageSection").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
